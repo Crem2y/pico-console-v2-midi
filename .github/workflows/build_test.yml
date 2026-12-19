@@ -18,7 +18,6 @@ jobs:
         matrix:
           example:
             - 'pico_console_v2_midi'
-            - 'pico_southbridge'
     runs-on: ubuntu-latest
 
     steps:

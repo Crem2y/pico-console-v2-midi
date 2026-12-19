@@ -19,12 +19,6 @@
     - **pico-examples**, licensed under the **BSD 3-Clause License**.  
     See `pico-examples-BSD-3-Clause.txt`.
 
-    - **pico-extras**, licensed under the **BSD 3-Clause License**.  
-    See `pico-extras-BSD-3-Clause.txt`.
-
-    - **pico-playgrounds**, licensed under the **BSD 3-Clause License**.  
-    See `pico-playgrounds-BSD-3-Clause.txt`.
-
 ---
 
 - **Adafruit_ILI9340** (by Limor Fried / Adafruit), licensed under the **MIT License**.  
